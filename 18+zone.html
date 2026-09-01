@@ -522,17 +522,21 @@ const streams = {
   }
 }
 
-  function playStream(id) {
-    const url = streams[id]; // без atob 
-    const video = document.getElementById('video');
-    if (Hls.isSupported()) {
-      const hls = new Hls();
-      hls.loadSource(url);
-      hls.attachMedia(video);
-    } else {
-      video.src = url;
+ function playStream(id) {
+  const url = streams[id];
+  const video = document.getElementById('video');
+  if (Hls.isSupported()) {
+    if (window.hls) {
+      window.hls.destroy(); // очистка предыдущего
     }
+    window.hls = new Hls();
+    window.hls.loadSource(url);
+    window.hls.attachMedia(video);
+  } else {
+    video.src = url;
   }
+}
+
 </script>
 
 </body>
