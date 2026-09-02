@@ -21,8 +21,8 @@
       padding: 16px;
       font-size: 1.2rem;
       border-radius: 8px;
-	  width: 90%;
-	  max-width: 400px;
+      width: 90%;
+      max-width: 400px;
       border: 1px solid #0ff;
       background: #111;
       color: #0f0;
@@ -45,21 +45,64 @@
     #protected {
       display: none;
     }
-	
-	
-	
-	
-	
-	
-		 /* === Основные стили === */
-    body {
-      margin: 0;
-      font-family: monospace;
-      background: #000;
-      color: #0f0;
-      text-align: center;
-      padding: 20px;
-    }
+
+   /* === Кнопка в неон-стиле === */
+.neon-link,
+.neon-theme-btn {
+  display: inline-block;
+  font-family: monospace;
+  font-size: 16px;
+  padding: 8px 12px;
+  max-width: 180px;
+  color: #00ffff;
+  background: black;
+  border: 2px solid #00ffff;
+  border-radius: 8px;
+  text-decoration: none;
+  box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff inset;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  box-sizing: border-box;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* === Hover === */
+.neon-link:hover,
+.neon-theme-btn:hover {
+  box-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff inset;
+  transform: scale(1.05);
+  margin-top: 15px;
+}
+
+/* === Мобильная адаптация === */
+@media screen and (max-width: 600px) {
+  .neon-link,
+  .neon-theme-btn {
+    font-size: 14px;
+    padding: 6px 10px;
+    max-width: 100%;
+    white-space: normal;
+    display: block;
+    margin: 6px auto;
+  }
+
+  .product-row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .product-row img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+
+
+
 
     /* === Заголовок === */
     .donate-title {
@@ -95,299 +138,15 @@
       box-shadow: 0 0 20px #0ff, 0 0 40px #0ff;
     }
     .qr-wrapper img {
-      width: 160px;
-      height: 160px;
+      width: 60px;
+      height: 60px;
       border-radius: 10px;
     }
     @keyframes neonPulse {
       0% { box-shadow: 0 0 10px #0ff, 0 0 20px #0ff; }
       100% { box-shadow: 0 0 20px #0ff, 0 0 40px #0ff, 0 0 60px #0ff; }
     }
-
-    /* === Поиск === */
-    #channelSearch {
-      width: 90%;
-      max-width: 500px;
-      padding: 12px;
-      margin: 20px auto;
-      display: block;
-      background: #111;
-      color: #0f0;
-      border: 1px solid #0ff;
-      border-radius: 8px;
-      font-size: 16px;
-      font-family: monospace;
-    }
-
-    /* === Каналы === */
-    details {
-      margin: 15px auto;
-      max-width: 600px;
-      background: #111;
-      border: 1px solid #0ff;
-      border-radius: 8px;
-      overflow: hidden;
-    }
-    summary {
-      padding: 12px;
-      background: #0ff;
-      color: #000;
-      font-weight: bold;
-      cursor: pointer;
-      text-align: left;
-    }
-    .channel-item {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 10px 15px;
-      background: #111;
-      border-bottom: 1px solid #0ff30;
-      cursor: pointer;
-      transition: 0.3s;
-    }
-    .channel-item:hover {
-      background: #0ff20;
-      box-shadow: 0 0 10px #0ff;
-    }
-    .channel-item img {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      border: 2px solid #0ff;
-      box-shadow: 0 0 6px #0ff;
-    }
-
-    /* === Плеер === */
-    #playerModal {
-      display: none;
-      position: fixed;
-      top: 0; left: 0;
-      width: 100%; height: 100%;
-      background: rgba(0,0,0,0.9);
-      z-index: 9999;
-      justify-content: center;
-      align-items: center;
-      flex-direction: column;
-      gap: 15px;
-    }
-    #tvPlayer {
-      width: 90%;
-      max-width: 800px;
-      border: 3px solid #0ff;
-      border-radius: 8px;
-      box-shadow: 0 0 20px #0ff;
-    }
-    .access-indicator {
-      color: #0f0;
-      font-weight: bold;
-      text-shadow: 0 0 10px #0f0;
-    }
-
-    /* === Кнопки === */
-    button {
-      padding: 10px 20px;
-      background: #0ff;
-      color: #000;
-      border: none;
-      border-radius: 6px;
-      font-weight: bold;
-      cursor: pointer;
-      margin: 5px;
-    }
-    button:hover {
-      background: #0c0;
-      box-shadow: 0 0 15px #0ff;
-    }
-
-    /* === Терминал === */
-    #terminal {
-      background: #000;
-      color: #0f0;
-      padding: 10px;
-      border: 1px solid #0f0;
-      border-radius: 6px;
-      max-width: 600px;
-      margin: 20px auto;
-      font-size: 14px;
-      text-align: left;
-      max-height: 200px;
-      overflow-y: auto;
-    }
-
-    /* === Футер === */
-    .contact-footer {
-      margin-top: 40px;
-      padding: 30px;
-      background: #111;
-      border-top: 2px solid #0ff;
-    }
-    .contact-list {
-      list-style: none;
-      padding: 0;
-      max-width: 300px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .contact-list li {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 8px 12px;
-      background: rgba(0,255,255,0.05);
-      border: 1px solid #0ff;
-      border-radius: 6px;
-    }
-    .contact-list img {
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      border: 2px solid #0ff;
-    }
-    .contact-list a, .contact-list span {
-      color: #0f0;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .contact-list span {
-      cursor: pointer;
-      text-decoration: underline;
-    }
-
-    /* === Модальное окно формы === */
-    #callbackModal {
-      display: none;
-      position: fixed;
-      top: 0; left: 0;
-      width: 93%; height: 93%;
-      background: rgba(0,0,0,0.9);
-      z-index: 10000;
-      justify-content: center;
-      align-items: center;
-    }
-    #callbackModal > div {
-  animation: modalFadeIn 0.4s ease-out;
-}
-.color-cycle {
-  font-family: monospace;
-  font-size: 18px;
-  font-weight: bold;
-  animation: colorShift 2s infinite;
-}
-@keyframes colorShift {
-  0%   { color: #0f0; }
-  33%  { color: #f00; }
-  66%  { color: #00f; }
-  100% { color: #0f0; }
-}
-
-    /* === Кнопка вверх === */
-    #scrollTopBtn {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: #000;
-      color: #0ff;
-      border: 1px solid #0ff;
-      border-radius: 50%;
-      padding: 10px;
-      font-size: 1.4em;
-      cursor: pointer;
-      z-index: 100;
-    }
-    #scrollTopBtn:hover {
-      transform: scale(1.1);
-      box-shadow: 0 0 12px #0ff;
-    }
-    /* === Кнопка в неон-стиле === */
-.neon-link,
-.neon-theme-btn {
-  display: inline-block;
-  font-family: monospace;
-  font-size: 16px;
-  padding: 8px 12px;
-  max-width: 180px;
-  color: #00ffff;
-  background: black;
-  border: 2px solid #00ffff;
-  border-radius: 8px;
-  text-decoration: none;
-  box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff inset;
-  transition: all 0.3s ease;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  box-sizing: border-box;
-  text-align: center;
-}
-
-/* === Hover === */
-.neon-link:hover,
-.neon-theme-btn:hover {
-  box-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff inset;
-  transform: scale(1.05);
-}
-
-/* === Мобильная адаптация === */
-@media screen and (max-width: 600px) {
-  .neon-link,
-  .neon-theme-btn {
-    font-size: 14px;
-    padding: 6px 10px;
-    max-width: 100%;
-    white-space: normal;
-    display: block;
-    margin: 6px auto;
-  }
-
-  .product-row {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .product-row img {
-    max-width: 100%;
-    height: auto;
-  }
-}
-	
-	
-	/* Анимация свечения */
-@keyframes neonPulse {
-  0% {
-    box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff inset;
-    color: #00ffff;
-  }
-  50% {
-    box-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff inset;
-    color: #0ff;
-  }
-  100% {
-    box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff inset;
-    color: #00ffff;
-  }
-}
-
-/* Применение к кнопке */
-button {
-  padding: 16px 32px;
-  background: #000;
-  color: #00ffff;
-  border: 2px solid #00ffff;
-  border-radius: 8px;
-  font-weight: bold;
-  cursor: pointer;
-  margin-top: 15px;
-  animation: neonPulse 2s infinite alternate;
-  transition: transform 0.3s ease;
-}
-
-button:hover {
-  transform: scale(1.05);
-}
-
+ 
   /* Эффект ошибки */
   input.error {
     border-color: red;
@@ -400,25 +159,6 @@ button:hover {
     75% { transform: translateX(-5px); }
     100% { transform: translateX(0); }
   }
-
-  .note { font-size: 1.10rem; color: #e7fff4; margin-bottom: 12px; }
-  .group {
-    width: 100%; max-width: 320px;
-    border: 1px solid #0f0;
-    padding: 16px; border-radius: 6px;
-    margin: 12px auto; text-align: center;
-  }
-  label { display: block; font-size: 0.85rem; margin-bottom: 4px; }
-  input[type="date"], input[type="time"] {
-    width: 90%; background: #e7fff4;
-    border: none; border-radius: 4px;
-    outline: none; padding: 8px;
-    font-size: 1rem; margin-bottom: 10px;
-  }
-  .boy { color: #2f6fed; font-weight: bold; }
-  .girl { color: #e83e8c; font-weight: bold; }
-  .unknown { color: #aaa; font-weight: bold; }
-	
   </style>
 </head>
 <body>
@@ -456,30 +196,29 @@ button:hover {
   <a href="temu.html" class="neon-link">🛒 Temu Витрина</a>
   <a href="beu.html" class="neon-link">✨ BEU</a>
   <a href="tvindex.html" class="neon-link">📺 Телеканалы</a>
-  <a href="https://yandex.ru/games/category/for_two_persons" target="_blank" class="neon-link">🎮 Игры для двоих</a>
   </div>
   
 
-  <video id="video" controls autoplay width="640" height="360"></video>
+  <video id="video" controls autoplay width="640" height="360" style= "margin-top: 25px; margin-bottom: 25px; border: 3px solid #0ff; border-radius: 8px; box-shadow: 0 0 20px #0ff;"></video>
   <div>
-    <button onclick="playStream(1)">Канал 1</button>
-    <button onclick="playStream(2)">Канал 2</button>
-    <button onclick="playStream(3)">Канал 3</button>
-    <button onclick="playStream(4)">Канал 4</button>
-    <button onclick="playStream(5)">Канал 5</button>
-    <button onclick="playStream(6)">Канал 6</button>
-    <button onclick="playStream(7)">Канал 7</button>
-    <button onclick="playStream(8)">Канал 8</button>
-    <button onclick="playStream(9)">Канал 9</button>
-    <button onclick="playStream(10)">Канал 10</button>
-    <button onclick="playStream(11)">Канал 11</button>
-    <button onclick="playStream(12)">Канал 12</button>
-    <button onclick="playStream(13)">Канал 13</button>
-    <button onclick="playStream(14)">Канал 14</button>
-    <button onclick="playStream(15)">Канал 15</button>
-    <button onclick="playStream(16)">Канал 16</button>
-    <button onclick="playStream(17)">Канал 17</button>
-    <button onclick="playStream(18)">Канал 18</button>
+    <button class="donate-title" onclick="playStream(1)">Канал 1</button>
+    <button class="donate-title" onclick="playStream(2)">Канал 2</button>
+    <button class="donate-title" onclick="playStream(3)">Канал 3</button>
+    <button class="donate-title" onclick="playStream(4)">Канал 4</button>
+    <button class="donate-title" onclick="playStream(5)">Канал 5</button>
+    <button class="donate-title" onclick="playStream(6)">Канал 6</button>
+    <button class="donate-title" onclick="playStream(7)">Канал 7</button>
+    <button class="donate-title" onclick="playStream(8)">Канал 8</button>
+    <button class="donate-title" onclick="playStream(9)">Канал 9</button>
+    <button class="donate-title" onclick="playStream(10)">Канал 10</button>
+    <button class="donate-title" onclick="playStream(11)">Канал 11</button>
+    <button class="donate-title" onclick="playStream(12)">Канал 12</button>
+    <button class="donate-title" onclick="playStream(13)">Канал 13</button>
+    <button class="donate-title"onclick="playStream(14)">Канал 14</button>
+    <button class="donate-title" onclick="playStream(15)">Канал 15</button>
+    <button class="donate-title" onclick="playStream(16)">Канал 16</button>
+    <button class="donate-title" onclick="playStream(17)">Канал 17</button>
+    <button class="donate-title" onclick="playStream(18)">Канал 18</button>
   </div>
 </div>
 
@@ -521,6 +260,12 @@ const streams = {
     setTimeout(()=>passField.classList.remove("error"),400);
   }
 }
+document.getElementById("pwd").addEventListener("keydown", function(event) {
+  if (event.key === "Enter") {
+    event.preventDefault(); // чтобы не перезагружалась страница
+    checkPwd();
+  }
+});
 
  function playStream(id) {
   const url = streams[id];

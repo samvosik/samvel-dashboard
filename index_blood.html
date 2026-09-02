@@ -415,6 +415,17 @@ function checkPwd(){
   document.getElementById('login').style.display="none";
   document.getElementById('protected').style.display="block";
 }
+
+window.addEventListener("DOMContentLoaded", () => {
+  const passField = document.getElementById("pwd");
+  passField.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+      event.preventDefault();
+      checkPwd();
+    }
+  });
+});
+
 </script>
 
 
