@@ -268,7 +268,18 @@ button:hover {
   table td:nth-child(4)::before { content: "Кто впереди"; }
 }
 
-
+.btn {
+  display: inline-block;
+  margin: 5px;
+  padding: 8px 12px;
+  background-color: #0f0;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn:hover {
+  background-color: #00ffff;
+}
 </style>
 </head>
 <body>
@@ -323,24 +334,10 @@ button:hover {
 </p>
 
 
-<style>
-.btn {
-  display: inline-block;
-  margin: 5px;
-  padding: 8px 12px;
-  background-color: #0f0;
-  border-radius: 6px;
-  text-decoration: none;
-  font-weight: bold;
-}
-.btn:hover {
-  background-color: #00ffff;
-}
-</style>
 
 <!-- Блок входа -->
 
-
+<div id="login">
   <p id="expireInfo" style="color:#0ff; font-size:1.1rem;"></p>
   <input type="password" id="pwd" placeholder="Пароль ">
   <p style="font-size:1.5rem;">
@@ -415,6 +412,16 @@ function checkPwd(){
   document.getElementById('login').style.display="none";
   document.getElementById('protected').style.display="block";
 }
+
+window.addEventListener("DOMContentLoaded", () => {
+  const passField = document.getElementById("pwd");
+  passField.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+      event.preventDefault(); // чтобы не перезагружалась страница
+      checkPwd();
+    }
+  });
+});
 
 </script>
 
