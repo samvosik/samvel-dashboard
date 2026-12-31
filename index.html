@@ -768,23 +768,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <div class="neon-hub">
-  <a href="index.html" class="neon-link">🏠 Главная</a>
-  <a href="index_blood.html" class="neon-link">🏆🧢 М. или 🎀🏆 д.</a>
-  <a href="lovemeet.html" class="neon-link">💖 LoveMeet (Разработка)</a>
-  <a href="discounts.html" class="neon-link">💰 Скидки</a>
-  <a href="ascii-mode.html" class="neon-link">📟 Гадание на игровых картах</a>
-  <a href="Games.html" class="neon-link">🎮 Games (Разработка)</a>
-  <a href="Exchange.html" class="neon-link">🌐 Exchange (Разработка)</a>
-  <a href="amazon.html" class="neon-link">🛍️ Amazon Витрина</a>
-  <a href="AliExpress.html" class="neon-link">🧧 AliExpress Витрина</a>
-  <a href="temu.html" class="neon-link">🛒 Temu Витрина</a>
-  <a href="beu.html" class="neon-link">✨ BEU</a>
-  <a href="tvindex.html" class="neon-link">📺 Телеканалы</a>
-  <a href="https://yandex.ru/games/category/for_two_persons" target="_blank" class="neon-link">🎮 Игры для двоих</a>
+  <a href="index.html" class="neon-link" data-i18n="navHome">🏠 Главная</a>
+  <a href="index_blood.html" class="neon-link" data-i18n="navBlood">🏆🧢 предсказания родов 🎀🏆</a>
+  <a href="beu.html" class="neon-link" data-i18n="navBeu">✨ BEU</a>
+  <a href="discounts.html" class="neon-link" data-i18n="navDiscounts">💰 Скидки</a>
+  <a href="tvindex.html" class="neon-link" data-i18n="navTv">📺 Телеканалы</a>
+<!--<a href="lovemeet.html" class="neon-link">💖 LoveMeet (Разработка)</a>-->  
+<!--<a href="ascii-mode.html" class="neon-link">📟 Гадание на игровых картах</a>-->
+<!--<a href="Games.html" class="neon-link">🎮 Games (Разработка)</a>-->
+<!--<a href="Exchange.html" class="neon-link">🌐 Exchange (Разработка)</a>-->
+<!--<a href="amazon.html" class="neon-link">🛍️ Amazon Витрина</a>-->
+<!--<a href="AliExpress.html" class="neon-link">🧧 AliExpress Витрина</a>-->
+<!--<a href="temu.html" class="neon-link">🛒 Temu Витрина</a>-->
+  
 </div>
 
 
- <h1 class="donate-title">💰 Для донатов</h1>
+<h1 class="donate-title" id="donate-title">💰 Для донатов</h1>
+
  
 
   <div class="qr-wrapper">
@@ -800,7 +801,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="lang-menu" class="lang-menu">
       <div onclick="applyTranslation('ru')">🇷🇺 Русский</div>
       <div onclick="applyTranslation('en')">🇬🇧 English</div>
-      <div onclick="applyTranslation('am')">🇦🇲 Հայերեն</div>
+    <!--<div onclick="applyTranslation('am')">🇦🇲 Հայերեն</div>-->
     </div>
   </div>
   
@@ -1020,15 +1021,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <ul class="contact-list">
     <li>
       <img src="icons/phone.png" alt="phone" width="22" height="18" />
-      <a href="tel:+37493446453">+374 93 44 64 53</a>
+      <a href="tel:--------------------">--------------------</a>
     </li>
     <li>
       <img src="icons/viber.png" alt="Viber" width="22" height="18" />
-      <a href="viber://chat?number=%2B37493446453">+374 93 44 64 53</a>
+      <a href="viber://chat?number=--------------------">--------------------</a>
     </li>
     <li>
       <img src="icons/WhatsApp.png" alt="WhatsApp" width="22" height="18" />
-      <a href="https://wa.me/37493446453">+374 93 44 64 53</a>
+      <a href="https://wa.me/--------------------">--------------------</a>
     </li>
     <li>
       <img src="icons/Telegram.png" alt="Telegram" width="22" height="18" />
@@ -1112,81 +1113,143 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </script>
 
   
-  <script>
- const translations = {
-  ru: {
-    title: "🎁 Полезные ссылки",
-    ticker: "🔥 Переходи по ссылкам — и получай бонусы! Спасибо за поддержку 💙",
-    toggleTheme: "🌗 ",
-    referralInfo: `Привет! 👋 Здесь собраны проверенные сервисы, с которыми я лично работаю. Переходи по ссылкам, регистрируйся — и давай вместе зарабатывать онлайн 💸<br><br>Мои личные рекомендации: сервисы, которые реально платят. Поддержи меня — переходи по ссылке и регистрируйся 💙<br><br>Начни свой путь в онлайн-заработке уже сегодня! Ниже — самые удобные площадки, с которых когда-то начинал и я. Дерзай! 🔥`,
-    tickerNeon: `🎧 Поищи 📡 — и система раскроет секрет...Попробуй коснуться 📡...📡...📡 Неоновая станция таит больше, чем видно...`,
-    tickerBottom: `🎧 Включай плеер, слушай музыку и лови бонусы!`
-  },
-  en: {
-    title: "🎁 Useful Links",
-    ticker: "🔥 Follow the links and grab your bonuses! Thanks for the support 💙",
-    toggleTheme: "🌗 ",
-    referralInfo: `Hi there! 👋 Here are trusted platforms that I personally use. Follow the links, register — and let's earn online together 💸<br><br>My personal picks: these are services that actually pay. Support me by registering through the link 💙<br><br>Start your journey in online income today! Below are my favorite platforms I once started with. Let's go! 🔥`,
-    tickerNeon: `🎧 Search 📡 — and the system will reveal a secret... Try touching 📡...📡...📡 The neon station hides more than meets the eye...`,
-    tickerBottom: `🎧 Turn on the player, enjoy the music and grab rewards!`
-  },
-  am: {
-    title: "🎁 Օգտակար հղումներ",
-    ticker: "🔥 Անցիր հղումներով և ստացիր բոնուսներ։ Շնորհակալություն աջակցության համար 💙",
-    toggleTheme: "🌗 ",
-    referralInfo: `Բարև՛։ 👋 Ահա վստահելի հարթակներ, որոնք անձամբ եմ օգտագործում։ Անցիր հղումներով, գրանցվիր — և եկ միասին առցանց վաստակենք 💸<br><br>Իմ անձնական ընտրանին՝ ծառայություններ, որոնք իրոք վճարում են։ Աջակցիր ինձ՝ գրանցվելով հղմամբ 💙<br><br>Սկսիր քո ուղին առցանց վաստակման մեջ հենց այսօր։ Ստորև իմ սիրելի հարթակներն են։ Դեպի առաջ! 🔥`,
-    tickerNeon: `🎧 Փնտրիր 📡 — և համակարգը կբացի գաղտնիքը... Փորձիր դիպչել 📡...📡...📡 Նեոնային կայանը թաքցնում է ավելին, քան տեսնում ես...`,
-    tickerBottom: `🎧 Միացրու նվագարկիչը, վայելիր երաժշտությունը և ստացիր բոնուսներ։`
+<script>
+  const translations = {
+    ru: {
+	  navHome: "🏠 Главная",
+	  navBeu: "✨ BEU",
+	  navDiscounts: "💰 Скидки",
+	  navTv: "📺 Телеканалы",
+	  navBlood: "🏆🧢 предсказания родов 🎀🏆",
+	  donateTitle: "💰 Для донатов",
+      refTitle: "🔍Тут, конечно, всё перемешано, но разберётесь сами.",
+      title: "🎁 Полезные ссылки",
+      ticker: "🔥 Переходи по ссылкам — и получай бонусы! Спасибо за поддержку 💙",
+      toggleTheme: "🌗 ",
+      referralInfo: `Привет! 👋 Здесь собраны проверенные сервисы, с которыми я лично работаю. Переходи по ссылкам, регистрируйся — и давай вместе зарабатывать онлайн 💸<br><br>Мои личные рекомендации: сервисы, которые реально платят. Поддержи меня — переходи по ссылке и регистрируйся 💙<br><br>Начни свой путь в онлайн-заработке уже сегодня! Ниже — самые удобные площадки, с которых когда-то начинал и я. Дерзай! 🔥`,
+      tickerNeon: `🎧 Поищи 📡 — и система раскроет секрет...Попробуй коснуться 📡...📡...📡 Неоновая станция таит больше, чем видно...`,
+      tickerBottom: `🎧 Включай плеер, слушай музыку и лови бонусы!`
+    },
+    en: {
+	  navHome: "🏠 Home",
+	  navBeu: "✨ BEU",
+	  navDiscounts: "💰 Discounts",
+	  navTv: "📺 TV Channels",
+	  navBlood: "🏆🧢 Gender Prediction 🎀🏆",
+	  donateTitle: "💰 For Donations",
+      refTitle: "🔍Everything is mixed up here, of course, but you'll figure it out.",
+      title: "🎁 Useful Links",
+      ticker: "🔥 Follow the links and grab your bonuses! Thanks for the support 💙",
+      toggleTheme: "🌗 ",
+      referralInfo: `Hi there! 👋 Here are trusted platforms that I personally use. Follow the links, register — and let's earn online together 💸<br><br>My personal picks: these are services that actually pay. Support me by registering through the link 💙<br><br>Start your journey in online income today! Below are my favorite platforms I once started with. Let's go! 🔥`,
+      tickerNeon: `🎧 Search 📡 — and the system will reveal a secret... Try touching 📡...📡...📡 The neon station hides more than meets the eye...`,
+      tickerBottom: `🎧 Turn on the player, enjoy the music and grab rewards!`
+    }
+  };
+
+  // --- Логика печатной машинки ---
+  let currentRefText = translations.ru.refTitle;
+  const titleEl = document.getElementById("ref-title");
+  let i = 0;
+  let typeTimer, explodeTimer, restartTimer;
+
+  function typeWriter() {
+    if (i < currentRefText.length) {
+      const span = document.createElement("span");
+      span.textContent = currentRefText.charAt(i);
+      titleEl.appendChild(span);
+      i++;
+      typeTimer = setTimeout(typeWriter, 120);
+    } else {
+      explodeTimer = setTimeout(() => {
+        [...titleEl.children].forEach((span, idx) => {
+          setTimeout(() => {
+            span.classList.add("explode-letter");
+          }, idx * 30);
+        });
+
+        restartTimer = setTimeout(() => {
+          titleEl.textContent = "";
+          i = 0;
+          typeWriter();
+        }, 1000);
+      }, 1000);
+    }
   }
-};
 
+  function startTypeWriter(newText) {
+    // Останавливаем все запущенные таймеры анимации
+    clearTimeout(typeTimer);
+    clearTimeout(explodeTimer);
+    clearTimeout(restartTimer);
+    
+    // Обновляем текст и запускаем заново
+    currentRefText = newText;
+    titleEl.textContent = "";
+    i = 0;
+    typeWriter();
+  }
 
-    const savedTheme = localStorage.getItem('theme');
-if (savedTheme === 'dark') {
-  document.body.classList.add('dark');
-}
+  // --- Тема и переводы ---
+  const savedTheme = localStorage.getItem('theme');
+  if (savedTheme === 'dark') {
+    document.body.classList.add('dark');
+  }
 
- function toggleTheme() {
-  document.body.classList.toggle('dark');       // <-- ставим/снимаем .dark
-  document.body.classList.toggle('dark-theme'); // <-- дублируем для безопасности
-  localStorage.setItem('theme', document.body.classList.contains('dark') ? 'dark' : 'light');
-}
+  function toggleTheme() {
+    document.body.classList.toggle('dark');
+    document.body.classList.toggle('dark-theme');
+    localStorage.setItem('theme', document.body.classList.contains('dark') ? 'dark' : 'light');
+  }
 
+  function toggleLangMenu() {
+    const menu = document.getElementById('lang-menu');
+    menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+  }
 
-    function toggleLangMenu() {
-      const menu = document.getElementById('lang-menu');
-      menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+  function applyTranslation(lang) {
+    const t = translations[lang] || translations.ru;
+	// Автоматический перевод всех элементов с атрибутом data-i18n
+document.querySelectorAll('[data-i18n]').forEach(el => {
+  const key = el.getAttribute('data-i18n');
+  if (t[key]) {
+    el.textContent = t[key];
+  }
+});
+
+	document.getElementById('donate-title').textContent = t.donateTitle;
+    document.getElementById('page-title').textContent = t.title;
+    document.getElementById('ticker-text').textContent = t.ticker;
+    document.getElementById('toggle-theme-btn').textContent = t.toggleTheme;
+    localStorage.setItem('language', lang);
+    document.getElementById('lang-menu').style.display = 'none';
+    document.getElementById('ticker-neon-text').innerHTML = t.tickerNeon;
+    document.getElementById('referral-text').innerHTML = t.referralInfo;
+    document.getElementById('ticker-bottom-text').textContent = t.tickerBottom;
+
+    // Перезапускаем печатную машинку с новым переводом
+    startTypeWriter(t.refTitle);
+
+    if (window.dataLayer) {
+      window.dataLayer.push({
+        event: 'language_switch',
+        language: lang
+      });
     }
 
-    function applyTranslation(lang) {
-      const t = translations[lang] || translations.ru;
-      document.getElementById('page-title').textContent = t.title;
-      document.getElementById('ticker-text').textContent = t.ticker;
-      document.getElementById('toggle-theme-btn').textContent = t.toggleTheme;
-      localStorage.setItem('language', lang);
-      document.getElementById('lang-menu').style.display = 'none';
-      document.getElementById('ticker-neon-text').innerHTML = t.tickerNeon;
-      document.getElementById('referral-text').innerHTML = t.referralInfo;
-      document.getElementById('ticker-bottom-text').textContent = t.tickerBottom;
-      // 🛰️ GTM-событие
-  if (window.dataLayer) {
-    window.dataLayer.push({
-      event: 'language_switch',
-      language: lang
-    });
+    if (typeof logEvent === 'function') {
+      logEvent('language_switch', lang);
+    }
   }
 
-  // 📡 Терминальный лог
-  logEvent('language_switch', lang);
-}
+  window.addEventListener('DOMContentLoaded', () => {
+    const theme = localStorage.getItem('theme');
+    const lang = localStorage.getItem('language') || 'ru';
+    if (theme === 'dark') document.body.classList.add('dark');
+    applyTranslation(lang);
+  });
+</script>
 
-    window.onload = () => {
-      const theme = localStorage.getItem('theme');
-      const lang = localStorage.getItem('language') || 'ru';
-      if (theme === 'dark') document.body.classList.add('dark');
-      applyTranslation(lang);
-    };
-  </script>
 
 <script>
   const stations = [
@@ -1306,9 +1369,9 @@ window.addEventListener('DOMContentLoaded', () => {
 💬 Спасибо, что посетили панель! 
 🚀 Возвращайтесь — система ждёт!
 💬 Thank you for visiting the panel! 
-🚀 Come back — the system is waiting!
-💬 Շնորհակալություն վահանակ այցելելու համար։ 
-🚀 Վերադարձեք՝ համակարգը սպասում է։`;
+🚀 Come back — the system is waiting!`;
+// 💬 Շնորհակալություն վահանակ այցելելու համար։ 
+// 🚀 Վերադարձեք՝ համակարգը սպասում է։
 
     const typingSpeed = 35;
 
@@ -1416,8 +1479,8 @@ let currentBanner = 0;
 // 📌 Строки на трёх языках
 const footerMultilang = `
 💡 System active. Click terminal to reboot.
-💡 Система активна. Нажмите терминал для перезапуска.
-💡 Համակարգը պատրաստ է։ Սեղմիր վերակատարելու համար։`;
+💡 Система активна. Нажмите терминал для перезапуска.`;
+//💡 Համակարգը պատրաստ է։ Սեղմիր վերակատարելու համար։
 
 if (matrixEl) {
   matrixEl.tabIndex = 0;
@@ -1581,38 +1644,7 @@ document.addEventListener('DOMContentLoaded', () => {
  })
 </script>
 
-<script>
-  const text = "🔍Тут, конечно, всё перемешано, но разберётесь сами.";
-  const title = document.getElementById("ref-title");
-  let i = 0;
 
-  function typeWriter() {
-    if (i < text.length) {
-      const span = document.createElement("span");
-      span.textContent = text.charAt(i);
-      title.appendChild(span);
-      i++;
-      setTimeout(typeWriter, 120);
-    } else {
-      setTimeout(() => {
-        // применяем анимацию к каждой букве
-        [...title.children].forEach((span, idx) => {
-          setTimeout(() => {
-            span.classList.add("explode-letter");
-          }, idx * 30); // задержка для эффекта "разлета"
-        });
-
-        setTimeout(() => {
-          title.textContent = "";
-          i = 0;
-          typeWriter(); // запуск заново
-        }, 1000);
-      }, 1000);
-    }
-  }
-
-  typeWriter(); 
-</script>
 
 
 
